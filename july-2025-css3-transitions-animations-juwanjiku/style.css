@@ -1,0 +1,111 @@
+/* General page style */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* dark tech gradient */
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  animation: fadeIn 1.5s ease-in-out; /* page fade-in */
+}
+
+/* Main heading */
+h1 {
+  margin-top: 20px;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 5px black;
+}
+
+/* Form container */
+form {
+  background: rgba(255, 255, 255, 0.1); /* transparent glass effect */
+  padding: 20px;
+  border-radius: 12px;
+  width: 350px;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  text-align: left;
+  animation: floatUp 1s ease-out;
+  transition: transform 0.3s;
+}
+
+form:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(0, 198, 255, 0.6);
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Inputs & selects */
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 6px;
+}
+
+/* Checkboxes inline */
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/* Button styling */
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #00c6ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: pulse 2s infinite; /* glowing pulse */
+}
+
+button:hover {
+  background: #0072ff;
+  transform: scale(1.05);
+}
+
+/* Feedback message */
+#formMessage {
+  margin-top: 15px;
+  font-size: 1.1em;
+}
+
+/* JS-triggered glow for heading */
+.glow {
+  text-shadow: 0 0 20px #00c6ff, 0 0 40px #0072ff;
+}
+
+/* ==================
+   Animations
+================== */
+
+/* Page fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Form float-up */
+@keyframes floatUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Button pulse */
+@keyframes pulse {
+  0% { box-shadow: 0 0 0px #00c6ff; }
+  50% { box-shadow: 0 0 20px #00c6ff; }
+  100% { box-shadow: 0 0 0px #00c6ff; }
+}

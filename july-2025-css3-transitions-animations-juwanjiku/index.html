@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial scale=1.0">
+        <title>Tech Conference 2025</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Tech Innovators Conference 2025</h1>
+        <p>Welcome!Register to the most exciting tech event of the year.</p>
+
+    <form id="registrationForm">
+  <h2>Register Now</h2>
+
+  <label for="fullname">Full Name:</label>
+  <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+
+  <label for="email">Email Address:</label>
+  <input type="email" id="email" name="email" placeholder="Enter your email">
+
+  <label for="ticket">Ticket Type:</label>
+  <select id="ticket" name="ticket">
+    <option value="">-- Select a ticket --</option>
+    <option value="standard">Standard - $99</option>
+    <option value="vip">VIP - $199</option>
+    <option value="student">Student - $49</option>
+  </select>
+
+  <label for="workshop">Interested Workshop:</label>
+  <input type="checkbox" id="ai" name="workshop" value="AI"> AI & Machine Learning
+  <input type="checkbox" id="web3" name="workshop" value="Web3"> Web3 & Blockchain
+  <input type="checkbox" id="cloud" name="workshop" value="Cloud"> Cloud Computing
+
+  <br><br>
+  <button type="submit">Register</button>
+</form>
+
+<!-- Feedback message -->
+<p id="formMessage"></p>
+
+ <!-- Linking JS-->
+  <script src="script.js"></script>
+    </body>
+</html>
